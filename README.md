@@ -4,7 +4,7 @@
 
 The Windows volume mixer on a single Stream Deck dial. Turn it to change the volume of an app, press it to go to the next app, hold it to mute. Every app that plays sound joins the list on its own, with its own icon, so you never assign apps to dials again.
 
-Made for the Stream Deck + dials and touch strip. On other Stream Deck models it works on keys. No administrator rights needed.
+Made for the Stream Deck + dials and touch strip. On other Stream Deck models it works on keys. No administrator rights needed. Using Elgato Wave Link 3? Its channels and mixes join the same list.
 
 ## One dial, every app
 | On the dial | What it does |
@@ -38,6 +38,8 @@ When Wave Link 3 is running, its channels (System, Music, Game, Chat…) join th
 - Untick channels you don't need in the Wave Link section of the settings
 
 Changes made in Wave Link show up on the Stream Deck right away.
+
+![Wave Link channels and mixes on the dial](images/wavelink.png)
 
 ## Keys
 Each key shows the app's icon, a volume ring that pulses with the sound, and the app's name. In the key's settings, choose what a press does:
