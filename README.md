@@ -30,6 +30,15 @@ Apps join the list when they start using sound and leave when they close, just l
 
 ![Touch strip on the Stream Deck +](images/touch-strip.png)
 
+## Elgato Wave Link 3
+When Wave Link 3 is running, its channels (System, Music, Game, Chat…) join the dial's list next to your apps, with the channel's own icon and a live level meter from Wave Link. Nothing to set up.
+- **Turn** changes the channel's volume, **hold** or **tap** mutes it
+- **Channel level**: choose whether a turn changes the channel's own volume or its volume in one mix (for example only in your Stream Mix)
+- **Wave Link mixes**: add the mixes (Personal, Stream, Chat…) to the list too
+- Untick channels you don't need in the Wave Link section of the settings
+
+Changes made in Wave Link show up on the Stream Deck right away.
+
 ## Keys
 Each key shows the app's icon, a volume ring that pulses with the sound, and the app's name. In the key's settings, choose what a press does:
 - **Next app** or **Previous app** (hold the key to mute or unmute)
@@ -57,10 +66,14 @@ Changes you make in the Windows volume mixer show up on the Stream Deck right aw
 ## Requirements
 - Windows 10 / 11, Stream Deck 6.9 or later
 - Stream Deck + for the dials and touch strip; other models work with keys
+- Optional: Elgato Wave Link 3 for Wave Link channels and mixes
 
 The plugin uses the same Windows audio settings as the volume mixer. No virtual audio cables, no drivers, no account. No data leaves your computer.
 
 ## Release notes
+
+### 1.0.1
+- Elgato Wave Link 3 support: Wave Link channels appear on the dial next to your apps (turn for the channel volume, hold or tap to mute, live level meter). A channel's dial can change its own volume or its volume in one mix. Wave Link mixes can be added to the list too.
 
 ### 1.0.0
 - First release: one dial for every app playing sound (turn for volume, press for the next app, press and turn to browse, hold to mute); touch strip with the app's icon, a volume slider in the app's color and a live level meter; touch and hold to select the app in front; keys for next / previous app, volume up / down, mute and app in front; groups A–D; master volume, microphone and system sounds in the list; hide apps or show only apps playing sound.
