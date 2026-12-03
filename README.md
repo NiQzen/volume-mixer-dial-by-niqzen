@@ -39,7 +39,9 @@ When Wave Link 3 is running, its channels (System, Music, Game, Chat…) join th
 
 Changes made in Wave Link show up on the Stream Deck right away.
 
-![Wave Link channels and mixes on the dial](images/wavelink.png)
+![Turn the dial, the channel moves in Wave Link](images/wavelink.png)
+
+![Wave Link channels, mixes and mute on the dial](images/wavelink-more.png)
 
 ## Keys
 Each key shows the app's icon, a volume ring that pulses with the sound, and the app's name. In the key's settings, choose what a press does:
